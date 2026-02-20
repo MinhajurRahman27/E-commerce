@@ -6,7 +6,7 @@ import Link from "next/link";
 
 const ProductCard = ({product}) => {
   return (
-    <Link href={'/'}>
+    <Link href={`/product/${product.id}`}>
       <div className="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow flex flex-col h-full cursor-pointer">
         <div className="relative h-64 bg-white p-4">
           <Image
